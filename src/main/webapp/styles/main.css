@@ -2,7 +2,7 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 85%;
-    background-color: #fff8f0; /* cam nhạt nền toàn trang */
+    background-color: #e6f9f4; /* xanh ngọc nhạt nền toàn trang */
     margin: 0;
     display: flex;
     justify-content: center;
@@ -13,20 +13,21 @@ body {
 /* Khung container ở giữa */
 .container {
     background-color: #fff;
-    border: 2px solid #ffb347;   /* viền cam nhạt */
-    border-radius: 8px;
+    border: 2px solid #80cbc4;   /* viền xanh ngọc nhạt */
+    border-radius: 10px;
     padding: 2em;
     margin-top: 3em;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
     width: 400px;
 }
 
 /* Tiêu đề */
 h1 {
-    font-size: 140%;
-    color: #ff7f50; /* cam */
-    margin-bottom: .5em;
+    font-size: 150%;
+    color: #00796b; /* xanh teal đậm */
+    margin-bottom: .6em;
     text-align: center;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
 }
 
 /* Label */
@@ -42,16 +43,23 @@ label {
 input[type="text"], input[type="email"] {
     width: 15em;
     margin-left: 0.5em;
-    margin-bottom: 0.5em;
-    padding: 0.3em;
-    border: 1px solid #ccc;
-    border-radius: 4px;
+    margin-bottom: 0.6em;
+    padding: 0.4em 0.5em;
+    border: 1px solid #b2dfdb;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+input[type="text"]:focus, input[type="email"]:focus {
+    border-color: #26a69a; /* xanh ngọc sáng */
+    outline: none;
+    box-shadow: 0 0 6px rgba(38,166,154,0.4);
 }
 
 /* Span hiển thị dữ liệu */
 span {
     margin-left: 0.5em;
     margin-bottom: 0.5em;
+    color: #444;
 }
 
 /* Xuống dòng cho label + input */
@@ -69,14 +77,16 @@ br {
 
 /* Nút submit */
 input[type="submit"] {
-    background-color: #ffb347;
+    background: linear-gradient(135deg, #26a69a, #2bb673); /* xanh ngọc → xanh lá */
     color: white;
     border: none;
-    padding: 0.5em 1.2em;
-    border-radius: 4px;
+    padding: 0.6em 1.4em;
+    border-radius: 6px;
     cursor: pointer;
     font-weight: bold;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
 }
 input[type="submit"]:hover {
-    background-color: #ff944d;
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
